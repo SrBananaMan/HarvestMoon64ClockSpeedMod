@@ -1,0 +1,7 @@
+{
+    "name": "Clock Speed Control",
+    "version_number": "0.0.1",
+    "website_url": "https://github.com/SrBananaMan/HarvestMoon64ClockSpeedMod",
+    "description": "Adds a clock speed control for Harvest Moon 64",
+    "dependencies": []
+}
